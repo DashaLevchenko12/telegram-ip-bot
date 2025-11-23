@@ -1,0 +1,19 @@
+[
+  {
+    "user_id": 667364757,
+    "ip": "8.8.8.8",
+    "sure": true,
+    "reachable": true
+  },
+  {
+    "user_id": 667364757,
+    "ip": "8.8.8.8",
+    "sure": true,
+    "reachable": true,
+    "geo": {
+      "country": "United States",
+      "city": "Ashburn",
+      "org": "Google Public DNS"
+    }
+  }
+]
